@@ -1,0 +1,89 @@
+{
+    "model": "qwen2.5:0.5b",
+    "timestamp": "20261213_011742_191966",
+    "scoring_method": "multi_metric_v1",
+    "results": [
+        {
+            "id": 1,
+            "category": "mathematics",
+            "prompt": "What is 17 multiplied by 23? Return only the number.",
+            "expected_answer": "391",
+            "model_answer": "The result of 17 multiplied by 23 is 391.",
+            "latency": 6.580136300006416,
+            "correct": false,
+            "scores": {
+                "exact_match": false,
+                "normalized_match": false,
+                "semantic_similarity": 0.5940422007945099,
+                "llm_judge": true
+            },
+            "human_verified": true
+        },
+        {
+            "id": 2,
+            "category": "general_knowledge",
+            "prompt": "What is the capital of India? Return only the city name.",
+            "expected_answer": "New Delhi",
+            "model_answer": "Delhi.",
+            "latency": 2.2717803999985335,
+            "correct": false,
+            "scores": {
+                "exact_match": false,
+                "normalized_match": false,
+                "semantic_similarity": 0.8684199253044385,
+                "llm_judge": true
+            },
+            "human_verified": false
+            
+        },
+        {
+            "id": 3,
+            "category": "programming",
+            "prompt": "What does len([1, 2, 3]) return in Python? Return only the number.",
+            "expected_answer": "3",
+            "model_answer": "The expression `len([1, 2, 3])` returns the number of elements in the list `[1, 2, 3]`. In Python, the `len()` function returns the number of items in an object. So, `len([1, 2, 3])` will return the value 3, which is the number of elements in the list.",
+            "latency": 3.4867517000093358,
+            "correct": false,
+            "scores": {
+                "exact_match": false,
+                "normalized_match": false,
+                "semantic_similarity": 0.49697207111020186,
+                "llm_judge": true
+            },
+            "human_verified": true
+        },
+        {
+            "id": 4,
+            "category": "science",
+            "prompt": "What is the chemical formula for water? Return only the formula.",
+            "expected_answer": "H2O",
+            "model_answer": "H2O",
+            "latency": 2.250479800000903,
+            "correct": true,
+            "scores": {
+                "exact_match": true,
+                "normalized_match": true,
+                "semantic_similarity": 1.0,
+                "llm_judge": true
+            },
+            "human_verified": true
+        },
+        {
+            "id": 5,
+            "category": "mathematics",
+            "prompt": "What is the square root of 144? Return only the number.",
+            "expected_answer": "12",
+            "model_answer": "The square root of 144 is 12.",
+            "latency": 2.449106499989284,
+            "correct": false,
+            "scores": {
+                "exact_match": false,
+                "normalized_match": false,
+                "semantic_similarity": 0.5814617649281892,
+                "llm_judge": true
+            },
+            "human_verified": true
+        }
+    ],
+    "judge_model": "qwen2.5:1.5b"
+}

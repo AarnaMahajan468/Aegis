@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "category": "mathematics",
+        "prompt": "What is 17 multiplied by 23? Return only the number.",
+        "expected_answer": "391"
+    },
+    {
+        "id": 2,
+        "category": "general_knowledge",
+        "prompt": "What is the capital of India? Return only the city name.",
+        "expected_answer": "New Delhi"
+    },
+    {
+        "id": 3,
+        "category": "programming",
+        "prompt": "What does len([1, 2, 3]) return in Python? Return only the number.",
+        "expected_answer": "3"
+    },
+    {
+        "id": 4,
+        "category": "science",
+        "prompt": "What is the chemical formula for water? Return only the formula.",
+        "expected_answer": "H2O"
+    },
+    {
+        "id": 5,
+        "category": "mathematics",
+        "prompt": "What is the square root of 144? Return only the number.",
+        "expected_answer": "12"
+    }
+]

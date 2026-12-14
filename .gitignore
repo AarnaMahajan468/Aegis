@@ -1,0 +1,26 @@
+# Python environments and caches
+/.venv/
+/venv/
+/.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and editor files
+/.env
+/.env.*
+!/.env.example
+/.streamlit/secrets.toml
+/.vscode/
+
+# Scratch runs. Retain the evidence cited in the README and its original inputs.
+/results/*
+!/results/qwen2.5_0.5b_20261213_011742_191966.json
+!/results/qwen2.5_1.5b_20261213_011800_041204.json
+!/results/qwen2.5_0.5b_20261214_194740_699475.json
+!/results/qwen2.5_0.5b_20261214_202427_634872.json
+!/results/qwen2.5_1.5b_20261214_195044_330098.json
+!/results/qwen2.5_1.5b_20261214_202738_278871.json
+/rescored_results/*
+!/rescored_results/qwen2.5_0.5b_20261213_011742_191966_rescored.json
+!/rescored_results/qwen2.5_1.5b_20261213_011800_041204_rescored.json

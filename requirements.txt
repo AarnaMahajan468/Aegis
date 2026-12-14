@@ -1,0 +1,9 @@
+# Direct dependencies verified with Python 3.12.16.
+numpy==2.5.5
+pandas==3.1.2
+requests==2.34.2
+streamlit==1.68.0
+
+# GSM8K sample preparation and automated tests.
+datasets==5.2.0
+pytest==9.2.0
